@@ -1,0 +1,24 @@
+name: Build VELVET
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Test DSP
+        run: clang++ -O3 -std=c++17 TestDSP.cpp -o /tmp/testvelvet && /tmp/testvelvet
+
+      - name: Build installer
+        run: bash 'Build Installer.command'
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: VELVET-Universal
+          path: VELVET-Universal.pkg
+          if-no-files-found: error
