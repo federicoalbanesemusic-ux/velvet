@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1303" height="434" viewBox="0 0 2172 724">
+<defs>
+<clipPath id="meter"><rect x="782" y="109" width="607" height="251"/></clipPath>
+<linearGradient id="steel" x1="0" x2="1" y1="0" y2="0"><stop stop-color="#bcb9a2"/><stop offset="1" stop-color="#716d59"/></linearGradient>
+<radialGradient id="cap" cx=".2" cy=".2" r=".9"><stop stop-color="#f0e9ce"/><stop offset="1" stop-color="#6d6653"/></radialGradient>
+</defs>
+<image xlink:href="Panel.png" width="2172" height="724"/>
+<g fill="#e6d5aa" font-family="Arial, sans-serif" font-size="25" text-anchor="middle" dominant-baseline="middle">
+<text x="1678" y="88" font-size="20">Abbey / Studio</text>
+<g><ellipse cx="459" cy="429" rx="127" ry="127" opacity=".25" fill="#000"/><image xlink:href="Knob.png" x="337" y="294" width="244" height="244" transform="rotate(22.5 459 416)"/></g>
+<g><ellipse cx="1719" cy="429" rx="127" ry="127" opacity=".25" fill="#000"/><image xlink:href="Knob.png" x="1597" y="294" width="244" height="244" transform="rotate(16.875 1719 416)"/></g>
+<g><ellipse cx="918" cy="565" rx="68.6" ry="68.6" fill="#000" opacity=".25"/><image xlink:href="Knob.png" x="852" y="491" width="132" height="132" transform="rotate(-85 918 557)"/></g>
+<g><ellipse cx="1254" cy="565" rx="68.6" ry="68.6" fill="#000" opacity=".25"/><image xlink:href="Knob.png" x="1188" y="491" width="132" height="132" transform="rotate(-63.75 1254 557)"/></g>
+<text x="459" y="609">6.0 dB</text><text x="1719" y="609">3.0 dB</text>
+<text x="918" y="662">0.30 s</text><text x="1254" y="662">2.0 dBm</text><text x="1254" y="701" font-size="19">2.25:1</text>
+</g>
+<g clip-path="url(#meter)"><path d="M1087 356 L852 255" stroke="#503e29" stroke-width="4.4" opacity=".3"/><path d="M1085 354 L850 253" stroke="#33271c" stroke-width="3.8"/></g>
+<g stroke-linecap="round">
+<g transform="translate(1903 90)"><path d="M1 1 V-22" stroke="#000" opacity=".45" stroke-width="20"/><path d="M0 0 V-23" stroke="#3d3b31" stroke-width="17"/><path d="M0 0 V-23" stroke="url(#steel)" stroke-width="13"/><circle cy="-23" r="8.5" fill="url(#cap)" stroke="#39382d"/></g>
+<g transform="translate(2016 90)"><path d="M1 1 V-22" stroke="#000" opacity=".45" stroke-width="20"/><path d="M0 0 V-23" stroke="#3d3b31" stroke-width="17"/><path d="M0 0 V-23" stroke="url(#steel)" stroke-width="13"/><circle cy="-23" r="8.5" fill="url(#cap)" stroke="#39382d"/></g>
+</g>
+</svg>

@@ -1,0 +1,77 @@
+Threshold 0.000 dBm, ratio 2.000, target GR 6.000 dB
+PASS coupled ratio law
+PASS GR ceiling
+Threshold 4.000 dBm, ratio 2.500, target GR 7.200 dB
+PASS coupled ratio law
+PASS GR ceiling
+Threshold 8.000 dBm, ratio 3.000, target GR 8.000 dB
+PASS coupled ratio law
+PASS GR ceiling
+Threshold 12.000 dBm, ratio 3.500, target GR 8.571 dB
+PASS coupled ratio law
+PASS GR ceiling
+Threshold 16.000 dBm, ratio 4.000, target GR 9.000 dB
+PASS coupled ratio law
+PASS GR ceiling
+2:1, 10 dB input step output delta 4.998 dB
+PASS audio transfer 2:1
+4:1, 10 dB input step output delta 2.489 dB
+PASS audio transfer 4:1
+Attack after 50 ms: 63.212%
+PASS 50 ms control attack
+Recovery after 0.300 s: 63.212%
+PASS release recovery
+Recovery after 1.300 s: 63.212%
+PASS release recovery
+Line response 30.000 Hz: -0.684 dB
+PASS bandwidth
+Line response 100.000 Hz: -0.060 dB
+PASS bandwidth
+Line response 1000.000 Hz: 0.000 dB
+PASS bandwidth
+Line response 10000.000 Hz: -0.555 dB
+PASS bandwidth
+Line response 15000.000 Hz: -1.157 dB
+PASS bandwidth
+25 dB GR test: GR 25.021 dB THD 0.647%
+PASS 25 dB GR attained
+PASS 1 kHz 25 dB GR THD target
+30 dB GR overload: GR 29.996 dB THD 2.362%
+PASS 30 dB GR attained
+PASS 1 kHz 30 dB GR THD target
+Near 25 dB GR at 35.000 Hz: 25.173 dB, THD 0.748%
+PASS sampled 25 dB GR distortion
+Near 25 dB GR at 50.000 Hz: 25.214 dB, THD 0.664%
+PASS sampled 25 dB GR distortion
+Near 25 dB GR at 100.000 Hz: 25.165 dB, THD 0.472%
+PASS sampled 25 dB GR distortion
+Near 25 dB GR at 5000.000 Hz: 25.004 dB, THD 0.586%
+PASS sampled 25 dB GR distortion
+Near 25 dB GR at 10000.000 Hz: 25.001 dB, THD 0.488%
+PASS sampled 25 dB GR distortion
+Near 25 dB GR at 15000.000 Hz: 25.001 dB, THD 0.424%
+PASS sampled 25 dB GR distortion
+Near 30 dB GR at 25.000 Hz: 29.724 dB, THD 2.214%
+PASS sampled 30 dB GR distortion
+Near 30 dB GR at 50.000 Hz: 29.894 dB, THD 2.303%
+PASS sampled 30 dB GR distortion
+Near 30 dB GR at 100.000 Hz: 29.954 dB, THD 2.155%
+PASS sampled 30 dB GR distortion
+Near 30 dB GR at 5000.000 Hz: 29.999 dB, THD 2.114%
+PASS sampled 30 dB GR distortion
+Near 30 dB GR at 10000.000 Hz: 29.999 dB, THD 1.727%
+PASS sampled 30 dB GR distortion
+PASS linked stereo preserves balance
+PASS dual mono independent gain control
+Profile 0: 20 ms GR 3.092 dB; 60 ms 6.895; steady 10.030; GR 300 ms after silence 7.261 dB
+Profile 1: 20 ms GR 6.394 dB; 60 ms 9.608; steady 10.030; GR 300 ms after silence 3.785 dB
+Profile 2: 20 ms GR 2.901 dB; 60 ms 6.614; steady 10.030; GR 300 ms after silence 7.247 dB
+PASS Studio attack meaningfully faster
+PASS Studio recovery meaningfully faster
+PASS modified feedback stable static response
+PASS RS124-inspired low-level transfer ratio
+PASS RS124-inspired high-level transfer ratio
+PASS RS124-inspired low-level transfer ratio
+PASS RS124-inspired high-level transfer ratio
+PASS factory preset selects real circuit profile
+All tests passed.
